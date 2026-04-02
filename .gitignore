@@ -1,0 +1,27 @@
+*/node_modules
+*/dist
+*/build
+*/coverage
+*/.cache
+*/.vscode
+*/.idea
+*/.DS_Store
+*/.env
+*/.env.local
+*/.env.development
+*/.env.production
+*/.env.test
+*/.env.*.local
+*/.eslintcache
+*/.prettiercache
+*/.next
+*/out
+*/.nuxt
+*/.vuepress
+*/.serverless
+*/.parcel-cache
+*/.rpt2_cache
+*/.rts2_cache
+*/.tsbuildinfo
+
+# Logs
